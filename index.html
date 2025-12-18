@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивті Мәтін</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 id="title">JavaScript арқылы Адаптивті Мәтін</h1>
+
+    
+<div id="localStorageNotice" class="notice" role="status" aria-live="polite">
+  Сіздің браузеріңіз localStorage-ты толық қолдамайды. Кейбір функциялар шектелуі мүмкін.
+</div>
+
+<h1>Lazy load кескіндер</h1>
+<p>Келесі бетаралық суреттер lazy-load (экранға келгенде ғана жүктеледі).</p>
+
+<div class="gallery" id="gallery">
+
+
+  <div class="card">
+    <img data-src="https://picsum.photos/id/1015/800/600" alt="Табиғат 1" class="lazy" />
+  </div>
+  <div class="card">
+    <img data-src="https://picsum.photos/id/1025/800/600" alt="Табиғат 2" class="lazy" />
+  </div>
+  <div class="card">
+    <img data-src="https://picsum.photos/id/1035/800/600" alt="Табиғат 3" class="lazy" />
+  </div>
+
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

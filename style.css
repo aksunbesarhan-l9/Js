@@ -1,0 +1,31 @@
+
+.large-text {
+    font-size: 32px;
+    color: darkblue;
+}
+
+
+.small-text {
+    font-size: 18px;
+    color: darkred;
+}
+
+body {
+    text-align: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; line-height: 1.4; padding: 1rem; }
+  .notice {
+    background: #fff4e5;
+    color: #663c00;
+    border: 1px solid #ffd8a8;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    display: none;
+  }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 1rem; }
+  .card { background:#f8f9fb; padding: 0.5rem; border-radius:8px; overflow:hidden; min-height:160px; display:flex; align-items:center; justify-content:center; }
+  img { width:100%; height:180px; object-fit:cover; display:block; background:linear-gradient(90deg,#eee,#ddd); }
+  .placeholder { color:#888; font-size:.9rem; padding:1rem; text-align:center; }
